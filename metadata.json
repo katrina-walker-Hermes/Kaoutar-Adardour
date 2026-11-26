@@ -1,0 +1,6 @@
+{
+  "name": "Steady Horizon",
+  "description": "A compassionate, privacy-first companion for tracking Bipolar Disorder Type 2 across mood, seasonal patterns, medication, sleep, physical health, diet, cycle, hobbies, emotional shocks, safety, and context-aware AI affirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
